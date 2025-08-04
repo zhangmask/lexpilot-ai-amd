@@ -1,0 +1,15 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "functions": {
+    "app/api/chat/route.ts": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "XINGHUO_API_KEY": "49e7eacaf518a39697317a21692a0cde",
+    "XINGHUO_API_SECRET": "NzA3YWQ1YjczNjFmZDgzMmMwOTk4Yjhj",
+    "XINGHUO_FLOW_ID": "7351608093474975746"
+  }
+}
